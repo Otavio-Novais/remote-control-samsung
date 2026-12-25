@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Controle TV</string>
+    <string name="no_ir">Este celular não tem emissor infravermelho acessível. As teclas não vão funcionar.</string>
+    <string name="edit_title">Código de %1$s</string>
+    <string name="edit_message">Digite o comando Samsung em hexadecimal, com dois caracteres (00 a FF). Ao salvar, o app já envia o sinal para você testar.</string>
+    <string name="save">Salvar e testar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="bad_code">Código inválido. Use dois caracteres, de 00 a FF.</string>
+    <color name="body">#17181B</color>
+    <style name="AppTheme" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/body</item>
+        <item name="android:statusBarColor">@color/body</item>
+        <item name="android:navigationBarColor">@color/body</item>
+        <item name="android:colorAccent">#7FB2FF</item>
+    </style>
+</resources>
